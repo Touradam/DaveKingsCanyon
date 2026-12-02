@@ -1508,4 +1508,19 @@
   if (prefersReducedMotion) {
     document.documentElement.style.scrollBehavior = "auto";
   }
+
+  /* The questions block stays closed until someone asks for it. */
+  var faqToggle = document.querySelector("#faq .faq-section-toggle");
+  if (faqToggle) {
+    var openFaq = function () {
+      faqToggle.open = true;
+    };
+    if (location.hash === "#faq") openFaq();
+    window.addEventListener("hashchange", function () {
+      if (location.hash === "#faq") openFaq();
+    });
+    document.querySelectorAll('a[href="#faq"]').forEach(function (link) {
+      link.addEventListener("click", openFaq);
+    });
+  }
 })();

@@ -374,6 +374,39 @@ a:hover {
 
 .section--faq {
   background: var(--ink);
+  padding-block: var(--space-lg);
+}
+
+.section--faq:has(.faq-section-toggle[open]) {
+  padding-block: var(--space-2xl);
+}
+
+.section--faq .faq-section-toggle {
+  border: 0;
+}
+
+.faq-section-toggle > .feature-summary {
+  justify-content: center;
+  gap: 0.85rem;
+  padding: 0;
+}
+
+.faq-section-toggle > .feature-summary::after {
+  margin-right: 0;
+}
+
+.faq-section-toggle > .feature-summary .section-title {
+  flex: 0 1 auto;
+}
+
+.faq-section-toggle > .feature-body {
+  padding: var(--space-md) 0 0;
+}
+
+.faq-section-toggle .section-lead {
+  max-width: 40rem;
+  margin-inline: auto;
+  text-align: center;
 }
 
 .section--land {
@@ -2095,12 +2128,12 @@ html.js .hero.is-parallax .hero-content {
   transition: transform var(--transition);
 }
 
-.feature-details[open] .feature-summary::after {
+.feature-details[open] > .feature-summary::after {
   transform: rotate(-135deg);
 }
 
 .feature-summary:hover,
-.feature-details[open] .feature-summary {
+.feature-details[open] > .feature-summary {
   color: var(--gold);
 }
 
@@ -3614,7 +3647,7 @@ body.nav-open .floating-cta {
 }
 
 [data-theme="light"] .feature-summary:hover,
-[data-theme="light"] .feature-details[open] .feature-summary {
+[data-theme="light"] .feature-details[open] > .feature-summary {
   color: var(--gold);
 }
 
