@@ -215,7 +215,7 @@
 [data-theme="light"] .weather-tule p,
 [data-theme="light"] .weather-breakdown li,
 [data-theme="light"] .weather-source,
-[data-theme="light"] .faq-item p,
+[data-theme="light"] .faq-list .feature-body p,
 [data-theme="light"] .contact-info > p,
 [data-theme="light"] .property-images-lead,
 [data-theme="light"] .quick-fact dd,
@@ -231,7 +231,7 @@
 [data-theme="light"] .potential-copy p,
 [data-theme="light"] .feature-body p,
 [data-theme="light"] .section-lead,
-[data-theme="light"] .faq-item p,
+[data-theme="light"] .faq-list .feature-body p,
 [data-theme="light"] .contact-info > p {
   line-height: 1.75;
 }
@@ -2113,26 +2113,14 @@ html.js .hero.is-parallax .hero-content {
   margin-inline: auto;
 }
 
-.faq-item {
-  padding-block: var(--space-md);
-  border-top: 1px solid var(--border);
-}
-
-.faq-item:last-child {
-  border-bottom: 1px solid var(--border);
-}
-
-.faq-item h3 {
-  margin: 0 0 var(--space-xs);
-  font-family: var(--font-display);
-  font-size: clamp(1.2rem, 1.05rem + 0.45vw, 1.45rem);
-  font-weight: 600;
-  letter-spacing: var(--ls-tight);
+.faq-list .feature-summary span {
+  flex: 1;
+  min-width: 0;
   line-height: var(--lh-title);
-  color: var(--text);
+  text-align: left;
 }
 
-.faq-item p {
+.faq-list .feature-body p {
   margin: 0;
   color: var(--text-muted);
   line-height: var(--lh-body);
