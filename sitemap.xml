@@ -2,39 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://touradam.github.io/DaveKingsCanyon/</loc>
+    <loc>https://kingscanyonroad.com/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://touradam.github.io/DaveKingsCanyon/assets/images/property-cover.jpeg</image:loc>
+      <image:loc>https://kingscanyonroad.com/assets/images/property-cover.jpeg</image:loc>
       <image:title>Aerial view of the Kings Canyon property along Highway 180</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://touradam.github.io/DaveKingsCanyon/assets/images/property-drone-0058.jpeg</image:loc>
+      <image:loc>https://kingscanyonroad.com/assets/images/property-drone-0058.jpeg</image:loc>
       <image:title>Aerial view looking west across the Dunlap acreage</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://touradam.github.io/DaveKingsCanyon/assets/images/property-aerial-all.jpeg</image:loc>
+      <image:loc>https://kingscanyonroad.com/assets/images/property-aerial-all.jpeg</image:loc>
       <image:title>Aerial view of the full Kings Canyon land holding</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://touradam.github.io/DaveKingsCanyon/assets/images/parcel-map-cleaned.png</image:loc>
+      <image:loc>https://kingscanyonroad.com/assets/images/parcel-map-cleaned.png</image:loc>
       <image:title>Parcel map of 44138 E. Kings Canyon Road</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://touradam.github.io/DaveKingsCanyon/assets/images/waterfalls.png</image:loc>
+      <image:loc>https://kingscanyonroad.com/assets/images/waterfalls.png</image:loc>
       <image:title>Seasonal waterfall on the property, visible from Highway 180</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://touradam.github.io/DaveKingsCanyon/property.md</loc>
+    <loc>https://kingscanyonroad.com/property.md</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://touradam.github.io/DaveKingsCanyon/llms.txt</loc>
+    <loc>https://kingscanyonroad.com/llms.txt</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

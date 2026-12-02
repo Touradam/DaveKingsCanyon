@@ -7,4 +7,4 @@ Allow: /
 # Curated map for AI agents (llms.txt convention)
 # https://llmstxt.org/
 
-Sitemap: https://touradam.github.io/DaveKingsCanyon/sitemap.xml
+Sitemap: https://kingscanyonroad.com/sitemap.xml
