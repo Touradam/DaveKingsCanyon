@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Kings Canyon Land">
+  <rect width="32" height="32" rx="6" fill="#0c0c0f"/>
+  <rect x="1" y="1" width="30" height="30" rx="5" fill="none" stroke="#c4a35a" stroke-width="1"/>
+  <text x="16" y="21" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-weight="700" fill="#e2c887">KC</text>
+</svg>
